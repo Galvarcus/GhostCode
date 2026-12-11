@@ -5,6 +5,8 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    assignees:
+      - "Galvarcus"
     open-pull-requests-limit: 5
 
   # Every Rust dependency is pinned to an exact version, by the rule in
@@ -15,6 +17,9 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    target-branch: "Development"
+    assignees:
+      - "Galvarcus"
     open-pull-requests-limit: 5
     groups:
       cargo:
